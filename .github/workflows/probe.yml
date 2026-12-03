@@ -5,4 +5,4 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 300
+      - run: echo ok
