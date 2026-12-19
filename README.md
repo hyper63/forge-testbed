@@ -15,3 +15,13 @@ matters; it exists so a develop run has somewhere to work.
 | Command | Does |
 | --- | --- |
 | `npm test` | Run the Node test suite |
+
+## Try the greeting
+
+Run this command from the repository root. No package installation is needed.
+
+```sh
+node --input-type=module -e 'import { greet } from "./src/greet.js"; console.log(greet("Ada"))'
+```
+
+It prints `Hello, Ada!`.
